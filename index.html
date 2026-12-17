@@ -67,6 +67,7 @@
 
     <section class="section" id="harness" role="tabpanel" tabindex="0" aria-labelledby="tab-harness" data-project-panel><div class="wrap">
       <div class="section-head"><div><p class="kicker">PROJECT 02 · 智能体工程</p><h2>Creator Harness 自研智能体运行框架</h2><p class="lead">Python Agent Loop + 工具系统 + 会话记忆 + 多任务 Skill Web 工作台</p><p class="lead">从模型适配器开始，自主实现工具注册、循环执行、会话记忆、CLI 和 FastAPI 网页。左侧任务库提供明确的“新建任务”和“新建文件夹”入口，可按文件夹与场景筛选；任务可选择独立 Skill，运行事件和文章版本会分别保存。Agent Loop 的 <code>max_steps</code> 进入每任务高级设置，默认 8、范围 1–20。</p></div><span class="demo">多任务 Web 工作台 · 已实测</span></div>
+      <p class="harness-status"><b>本机体验 Creator Harness</b>　<a href="http://127.0.0.1:8000/" target="_blank" rel="noopener noreferrer">打开本地创作工作台 ↗</a><br>需在运行 Harness 的电脑上访问。启动命令为 <code>uv run uvicorn creator_harness.web:app --host 127.0.0.1 --port 8000</code>（在 creator-harness 项目目录执行）。</p>
       <div class="harness-window" aria-label="Creator Harness 网页工作台界面示意">
         <div class="harness-top"><span class="harness-brand"><span class="harness-mark">CH</span>Creator Harness</span><span class="harness-live">本地 Harness 已就绪</span></div>
         <div class="harness-grid">
