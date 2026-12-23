@@ -31,7 +31,7 @@
 <body>
   <header class="topbar"><div class="wrap topbar-in">
     <a class="brand" href="#top"><span class="mark">GC</span><span>AI 项目集</span></a>
-    <nav aria-label="项目导航"><div class="project-tabs" role="tablist" aria-label="AI 项目集"><button class="project-tab" id="tab-content" type="button" role="tab" aria-controls="content" aria-selected="true" tabindex="0">公众号</button><button class="project-tab" id="tab-harness" type="button" role="tab" aria-controls="harness" aria-selected="false" tabindex="-1">Harness</button><button class="project-tab" id="tab-agent" type="button" role="tab" aria-controls="agent" aria-selected="false" tabindex="-1">Agent</button><button class="project-tab" id="tab-finance" type="button" role="tab" aria-controls="finance" aria-selected="false" tabindex="-1">投研</button></div><a class="practice-link" href="#practice">方法</a></nav>
+    <nav aria-label="项目导航"><div class="project-tabs" role="tablist" aria-label="AI 项目集"><button class="project-tab" id="tab-content" type="button" role="tab" aria-controls="content" aria-selected="true" tabindex="0">公众号</button><button class="project-tab" id="tab-harness" type="button" role="tab" aria-controls="harness" aria-selected="false" tabindex="-1">Harness</button><button class="project-tab" id="tab-agent" type="button" role="tab" aria-controls="agent" aria-selected="false" tabindex="-1">Agent</button><button class="project-tab" id="tab-finance" type="button" role="tab" aria-controls="finance" aria-selected="false" tabindex="-1">投研</button></div></nav>
   </div></header>
   <main id="top">
     <section class="hero"><div class="wrap">
@@ -59,8 +59,8 @@
       </div>
       <p class="work-note"><span>展示：公众号内容创作工作台界面示意</span><span>案例数据来自实际运营结果；界面内容已做脱敏演示</span></p>
 
-      <div class="metrics" aria-label="项目运营结果"><div class="metric metric-main"><b>60万+</b><span>累计浏览量</span></div><div class="metric"><b>4 个</b><span>实操运营公众号</span></div><div class="metric"><b>21 天</b><span>完成冷启动爆发</span></div><div class="metric"><b>18 篇</b><span>上万阅读贴图文章</span></div></div>
-      <div class="result"><strong>项目成果：</strong>实操运营4个公众号，21天完成冷启动爆发，累计浏览量突破<strong>60万+</strong>，产出<strong>2篇10W+、1篇6W+、15篇1W+</strong>爆款图文，合计18篇上万阅读贴图文章，验证了AI量产内容的商业落地能力。</div>
+      <div class="metrics" aria-label="项目运营结果"><div class="metric metric-main"><b>100万+</b><span>累计阅读量</span></div><div class="metric"><b>4 个</b><span>实操运营公众号</span></div><div class="metric"><b>21 天</b><span>完成冷启动爆发</span></div><div class="metric"><b>18 篇</b><span>上万阅读贴图文章</span></div></div>
+      <div class="result"><strong>项目成果：</strong>实操运营4个公众号，21天完成冷启动爆发，累计阅读量突破<strong>100万+</strong>，产出<strong>2篇10W+、1篇6W+、15篇1W+</strong>爆款图文，合计18篇上万阅读贴图文章，验证了AI量产内容的商业落地能力。</div>
 
       <div class="flow-box"><div class="flow-head"><h3>业务流程</h3><p>文案和视觉分别生成，经过规则检查与人工审核后再交付。</p></div><div class="flow" aria-label="公众号内容生产流程"><div class="flow-node"><small>01</small><b>选题与素材</b><span>明确方向和参考内容</span></div><div class="flow-node"><small>02</small><b>文章 / 贴图创作</b><span>文案与视觉分层协作</span></div><div class="flow-node"><small>03</small><b>程序质检</b><span>检查事实、格式与图文匹配</span></div><div class="flow-node"><small>04</small><b>人工审核</b><span>校准表达并确认风险</span></div><div class="flow-node"><small>05</small><b>内容交付</b><span>形成可用稿件</span></div></div></div>
     </div></section>
@@ -115,14 +115,7 @@
       <p class="model"><b>模型配置说明：</b>金融研究项目当前配置快照为 Solar Pro 4 · Nous provider（2026-10-16）。公众号内容链路由文本模型负责文案、独立视觉链路负责配图；具体运行模型按任务配置。</p>
     </div></section>
 
-    <section class="practice" id="practice"><div class="wrap">
-      <div class="practice-head"><p class="kicker">HOW I BUILD</p><h2>把 AI 做成能反复使用的工作流</h2><p>我会把任务拆到不同环节，明确模型、程序和人工各自负责什么，再用真实任务检查效果。</p></div>
-      <div class="practice-grid">
-        <article class="practice-card"><small>01 · 分工</small><h3>确定性工作交给程序</h3><p>指标计算、数据校验、格式与规则检查由代码处理；模型负责理解、生成和归纳；关键内容和最终决策由人工把关。</p></article>
-        <article class="practice-card"><small>02 · Skill 验证</small><h3>用固定样例重复检查</h3><p>提前写清输入、预期输出和验收标准，再用代表性任务反复跑，检查内容质量、事实完整性和交付状态。</p></article>
-        <article class="practice-card"><small>03 · 调试</small><h3>沿着任务链定位问题</h3><p>分别检查输入数据、Skill 规则、模型输出、工具调用和交付状态；改完后用同一组样例回归，确认问题已解决。</p></article>
-      </div>
-      <div class="verification"><h3>Skill 验证与迭代</h3><div class="verify-flow"><span>固定样例</span><i>→</i><span>检查输出</span><i>→</i><span>定位环节</span><i>→</i><span>调整规则</span><i>→</i><span>回归复测</span></div></div>
+    <section class="practice"><div class="wrap">
       <p class="summary"><strong>一句话总结：</strong>主动学习，用真实场景验证想法和AI落地效果，理论与实践不断结合提升AI能力</p>
     </div></section>
   </main>
