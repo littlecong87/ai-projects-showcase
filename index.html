@@ -183,6 +183,16 @@
       if (!raw.startsWith("try-")) document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
+  projectLinks.forEach((link) => {
+    link.addEventListener("click", (event) => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const tab = tabs.find((item) => item.getAttribute("aria-controls") === link.dataset.project);
+      if (!tab) return;
+      event.preventDefault();
+      activate(tab, { push: true });
+      document.getElementById(link.dataset.project)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
   tabs.forEach((tab) => {
     tab.addEventListener("click", () => activate(tab, { push: true }));
     tab.addEventListener("keydown", (event) => {
